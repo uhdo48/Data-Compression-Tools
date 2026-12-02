@@ -1,0 +1,11 @@
+Kompresi data adalah proses mengubah data menjadi bentuk yang lebih ringkas sehingga membutuhkan ruang penyimpanan yang lebih kecil atau waktu pengiriman yang lebih singkat. Teknik ini dipakai di hampir semua aspek teknologi informasi, mulai dari penyimpanan berkas, pengiriman data melalui jaringan, hingga pemutaran video dan musik.
+
+Secara umum, kompresi data dibagi menjadi dua jenis. Yang pertama adalah kompresi lossless, yaitu kompresi yang memungkinkan data asli dikembalikan secara utuh tanpa ada satu bit pun yang hilang. Contohnya adalah format ZIP, PNG, dan GZIP. Yang kedua adalah kompresi lossy, yaitu kompresi yang membuang sebagian informasi yang dianggap kurang penting, seperti pada format JPEG dan MP3.
+
+Pada proyek ini kita mempelajari tiga algoritma kompresi lossless yang klasik. Algoritma pertama adalah Run-Length Encoding atau RLE, yang mengganti deretan data berulang dengan jumlah pengulangan dan nilainya. Algoritma kedua adalah Huffman Coding, yang memberi kode bit pendek pada data yang sering muncul dan kode bit panjang pada data yang jarang muncul. Algoritma ketiga adalah Lempel-Ziv-Welch atau LZW, yang membangun kamus berisi pola data yang pernah muncul dan menggantinya dengan nomor kode.
+
+Setiap algoritma memiliki kelebihan dan kekurangan masing-masing. RLE sangat cepat tetapi hanya efektif untuk data yang banyak pengulangan. Huffman bekerja baik pada data yang distribusi frekuensinya tidak merata, seperti teks bahasa manusia. LZW sangat efektif untuk data yang memiliki pola berulang yang panjang, seperti dokumen teks yang panjang dan berkas log.
+
+Dalam dunia nyata, algoritma-algoritma ini sering digabungkan. Format DEFLATE yang dipakai oleh ZIP dan GZIP, misalnya, menggabungkan teknik kamus yang mirip dengan LZ77 dengan pengkodean Huffman. Dengan memahami dasar-dasarnya, kita dapat lebih mudah memahami cara kerja kompresor modern.
+
+Kompresi data adalah proses mengubah data menjadi bentuk yang lebih ringkas sehingga membutuhkan ruang penyimpanan yang lebih kecil. Data yang berulang dapat dikompresi dengan sangat baik oleh algoritma berbasis kamus. Data yang acak hampir tidak dapat dikompresi sama sekali.
